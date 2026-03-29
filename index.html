@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Wheps</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #000;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background-image: radial-gradient(white 1px, transparent 1px);
+        background-size: 30px 30px;
+        opacity: 0.2;
+        z-index: -1;
+    }
+
+    /* HERO */
+    .hero {
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Orbitron', sans-serif;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 80px;
+        letter-spacing: 10px;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from {
+            text-shadow: 0 0 10px #003366, 0 0 20px #0055ff;
+        }
+        to {
+            text-shadow: 0 0 30px #0055ff, 0 0 60px #00aaff;
+        }
+    }
+
+    .subtitle {
+        margin-top: 10px;
+        font-size: 20px;
+        color: #aaa;
+        letter-spacing: 3px;
+        animation: subtitleGlow 2s infinite alternate;
+    }
+
+    @keyframes subtitleGlow {
+        from {
+            text-shadow: 0 0 5px #444;
+        }
+        to {
+            text-shadow: 0 0 15px #888;
+        }
+    }
+
+    .section {
+        padding: 20px 20px 100px;
+        text-align: center;
+    }
+
+    .cards {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .card {
+        width: 260px;
+        height: 150px;
+        border-radius: 15px;
+        background: #111;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px) scale(1.05);
+    }
+
+    .card h2 {
+        text-align: center;
+        margin-top: 50px;
+        font-family: 'Orbitron', sans-serif;
+    }
+
+    /* Abyss */
+    .abyss {
+        animation: glowBlue 2s infinite alternate;
+    }
+
+    @keyframes glowBlue {
+        from { box-shadow: 0 0 10px #001f3f; }
+        to { box-shadow: 0 0 40px #0055ff; }
+    }
+
+    .abyss h2 { color: #1e90ff; }
+
+    /* Grace */
+    .grace {
+        animation: glowYellow 2s infinite alternate;
+    }
+
+    @keyframes glowYellow {
+        from { box-shadow: 0 0 10px #fff3a0; }
+        to { box-shadow: 0 0 40px #ffd700; }
+    }
+
+    .grace h2 { color: #ffd700; }
+
+    /* Ruby */
+    .ruby {
+        animation: glowRed 2s infinite alternate;
+    }
+
+    @keyframes glowRed {
+        from { box-shadow: 0 0 10px #ff0000; }
+        to { box-shadow: 0 0 40px #ff1a1a; }
+    }
+
+    .ruby h2 { color: #ff4d4d; }
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="title">Wheps</div>
+    <div class="subtitle">Coming in 2027</div>
+</div>
+
+<div class="section">
+    <div class="cards">
+
+        <div class="card abyss">
+            <h2>Abyss</h2>
+        </div>
+
+        <div class="card grace">
+            <h2>Grace</h2>
+        </div>
+
+        <div class="card ruby">
+            <h2>Ruby</h2>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
